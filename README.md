@@ -2,7 +2,7 @@
 Back-end developer passionate about building reliable, scalable systems.  
 Experienced with Java, Spring Boot, Spring Security, Hibernate, PHP, Python, and modern web technologies.  
 Interested in backend engineering, web development, networking, and cloud infrastructure.  
-Also familiar with Kafka, Redis, and other distributed systems tools.
+Also familiar with Kafka, Redis, and other tools.
 
 
 ## 🌐 Socials:
